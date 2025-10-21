@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng ký tham gia - Vòng quay may mắn</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-r from-orange-100 to-yellow-100 flex items-center justify-center h-screen">
+  <div class="bg-white p-8 rounded-2xl shadow-lg w-full max-w-md text-center">
+    <h1 class="text-2xl font-bold mb-6 text-orange-600">🎯 Đăng ký tham gia vòng quay may mắn</h1>
+    
+    <form id="registerForm" class="space-y-4">
+      <input type="text" id="name" placeholder="Họ và tên" required
+             class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-orange-400 outline-none">
+      <input type="text" id="major" placeholder="Chuyên ngành" required
+             class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-orange-400 outline-none">
+      <button type="submit"
+              class="bg-orange-500 text-white w-full py-3 rounded-lg hover:bg-orange-600 transition font-semibold">
+        Tham gia ngay
+      </button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
